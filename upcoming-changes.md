@@ -11,6 +11,9 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| bug fix: virt-launcher now correctly sends notify events with UID  | [#20419](https://github.com/kubevirt/kubevirt/pull/20419) | [xpivarc](https://github.com/xpivarc) |
+| Memory dumps are written with VIR_DUMP_BYPASS_CACHE, so dumping a hugepages-backed VM no longer gets virt-launcher OOM-killed.  | [#20242](https://github.com/kubevirt/kubevirt/pull/20242) | [mw-0](https://github.com/mw-0) |
+| Set libvirt max_core from the container RLIMIT_CORE hard limit so QEMU can start on capped nodes and still dump cores when allowed.  | [#20011](https://github.com/kubevirt/kubevirt/pull/20011) | [mnecas](https://github.com/mnecas) |
 | Notify server now rejects invalid events.  | [#20099](https://github.com/kubevirt/kubevirt/pull/20099) | [xpivarc](https://github.com/xpivarc) |
 | Fix virtctl ssh and scp ignoring global flags such as --context, --kubeconfig and --as.  | [#20384](https://github.com/kubevirt/kubevirt/pull/20384) | [0xFelix](https://github.com/0xFelix) |
 | Expose raw block I/O latency histogram statistics for VMI disks through the existing domain statistics path.  | [#19073](https://github.com/kubevirt/kubevirt/pull/19073) | [davmarro](https://github.com/davmarro) |
