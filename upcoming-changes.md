@@ -11,6 +11,7 @@ This list contains the noteworthy changes made after the latest KubeVirt release
 
 | Upcoming changes | PR                                                                   | Author                                          |
 |------------------|----------------------------------------------------------------------|-------------------------------------------------|
+| Fix premature domain deletion during slow QEMU startup (past 5 minutes) and restore finalize-before-delete ordering on guest shutdown by reverting the leftover inactive-domain deletion check from #14705 and the temporary deferral workaround from #18545.  | [#20244](https://github.com/kubevirt/kubevirt/pull/20244) | [rmohr](https://github.com/rmohr) |
 | bug fix: virt-launcher now correctly sends notify events with UID  | [#20419](https://github.com/kubevirt/kubevirt/pull/20419) | [xpivarc](https://github.com/xpivarc) |
 | Memory dumps are written with VIR_DUMP_BYPASS_CACHE, so dumping a hugepages-backed VM no longer gets virt-launcher OOM-killed.  | [#20242](https://github.com/kubevirt/kubevirt/pull/20242) | [mw-0](https://github.com/mw-0) |
 | Set libvirt max_core from the container RLIMIT_CORE hard limit so QEMU can start on capped nodes and still dump cores when allowed.  | [#20011](https://github.com/kubevirt/kubevirt/pull/20011) | [mnecas](https://github.com/mnecas) |
